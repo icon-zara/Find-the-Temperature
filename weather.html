@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find the Temperature</title>
+    <style>
+        h1{
+            text-align: center;
+            color:white;
+            font-size: 35px;
+        }
+        #box{
+            gap: 10px;
+            margin-top: 50px;
+            margin-left:110px;
+        }
+        #box_1{
+            background-color: #3b3355;
+            width:450px;
+            height:300px;
+            border-radius: 25px;
+        }
+        #para{
+            color:white;
+        }
+        body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-top: 200px;
+            background-color: #000505;
+        }
+        #button{
+            color:#5d5d81;
+            font-weight: bold;
+            background-color: #dbdbff;
+        }
+        #button:hover{
+            cursor: pointer;
+        }
+        #para{
+            margin-top:30px;
+            margin-left:15px;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+    <div id="box_1">
+    <h1>Find the Temperature! </h1>
+    <div id="box">
+    <input type="text" id="input" placeholder="Enter your city">
+    <button id="button">Enter</button>
+    <p id="para"></p>
+    </div>
+    </div>
+    <script src = "weather.js"></script> 
+</body>
+</html>
